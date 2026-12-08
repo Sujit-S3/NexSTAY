@@ -1,0 +1,284 @@
+/* ==========================================================================
+   NexSTAY — Mobile-First Responsive Architecture
+   Tested Breakpoints: 320px, 375px, 576px, 768px, 992px, 1200px, 1440px+
+   ========================================================================== */
+
+/* Base Mobile Rules (320px Small Mobile First)
+   -------------------------------------------------------------------------- */
+@media (max-width: 575.98px) {
+  .nexstay-navbar {
+    padding-block: 0.78rem;
+  }
+
+  .brand-wordmark {
+    font-size: 1.25rem;
+  }
+
+  .nexstay-navbar .navbar-collapse {
+    margin-top: 0.85rem;
+    padding: 1.15rem;
+    border-radius: var(--radius-md);
+    background: rgba(17, 17, 17, 0.94);
+    border: 1px solid rgba(197, 164, 109, 0.35);
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+  }
+
+  .site-header.is-scrolled .nexstay-navbar .navbar-collapse {
+    background: var(--bg-elevated);
+  }
+
+  .nexstay-navbar .nav-link {
+    padding: 0.65rem 0.5rem;
+  }
+
+  .nexstay-navbar .nav-link::after {
+    left: 0.5rem;
+    right: 0.5rem;
+  }
+
+  .hero-section {
+    padding-top: 5.75rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.16em;
+    gap: 0.5rem;
+  }
+
+  .eyebrow-rule {
+    width: 16px;
+  }
+
+  .hero-search-panel {
+    padding: 1rem;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  /* Prevent overlapping collage overflow on narrow 320px-375px screens */
+  .about-collage {
+    padding-right: 0;
+    padding-bottom: 0;
+  }
+
+  .about-main-frame {
+    max-width: 100%;
+  }
+
+  .about-inset-frame {
+    position: relative;
+    width: 82%;
+    margin: -2.25rem 0 0 auto;
+  }
+
+  .about-floating-badge {
+    position: static;
+    max-width: 100%;
+    margin-top: 0.85rem;
+  }
+
+  .lightbox-stage {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .lightbox-figure {
+    order: 1;
+    width: 100%;
+  }
+
+  .lightbox-prev {
+    order: 2;
+  }
+
+  .lightbox-next {
+    order: 3;
+  }
+
+  .stay-card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stay-card-footer .btn {
+    width: 100%;
+  }
+}
+
+/* 375px+ Standard Mobile
+   -------------------------------------------------------------------------- */
+@media (min-width: 375px) {
+  .hero-cta-group .btn {
+    width: auto;
+  }
+}
+
+/* 576px+ Large Mobile (Bootstrap sm)
+   -------------------------------------------------------------------------- */
+@media (min-width: 576px) {
+  .gallery-masonry {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 220px;
+    grid-auto-flow: dense;
+  }
+
+  .newsletter-input-group {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .newsletter-input {
+    flex: 1 1 auto;
+  }
+}
+
+/* 768px+ Tablet (Bootstrap md)
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  .nexstay-navbar .navbar-collapse {
+    margin-top: 0.85rem;
+    padding: 1.25rem;
+    border-radius: var(--radius-md);
+    background: rgba(17, 17, 17, 0.94);
+    border: 1px solid rgba(197, 164, 109, 0.35);
+  }
+
+  .site-header.is-scrolled .nexstay-navbar .navbar-collapse {
+    background: var(--bg-elevated);
+  }
+
+  .gallery-masonry {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 215px;
+    gap: 1.15rem;
+  }
+
+  .gallery-tile-tall {
+    grid-row: span 2;
+  }
+
+  .gallery-tile-wide {
+    grid-column: span 2;
+  }
+}
+
+/* 992px+ Laptop (Bootstrap lg)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  .nexstay-navbar .navbar-collapse {
+    margin-top: 0;
+    padding: 0;
+    border-radius: 0;
+    background: transparent !important;
+    border: 0;
+  }
+
+  .brand-wordmark {
+    font-size: 1.28rem;
+  }
+
+  .nexstay-navbar .nav-link {
+    padding: 0.48rem 0.42rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+
+  .nexstay-navbar .nav-link::after {
+    left: 0.42rem;
+    right: 0.42rem;
+  }
+
+  .nav-actions {
+    gap: 0.55rem !important;
+  }
+
+  .nav-actions .nexstay-btn-gold {
+    white-space: nowrap;
+    padding: 0.56rem 0.95rem;
+    font-size: 0.75rem;
+  }
+
+  .hero-section {
+    padding-top: 7.5rem;
+    padding-bottom: 5rem;
+  }
+
+  .gallery-masonry {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 225px;
+    gap: 1.25rem;
+  }
+}
+
+/* 1200px+ Desktop (Bootstrap xl)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1200px) {
+  .brand-wordmark {
+    font-size: 1.48rem;
+  }
+
+  .nexstay-navbar .nav-link {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.06em;
+  }
+
+  .nexstay-navbar .nav-link::after {
+    left: 0.85rem;
+    right: 0.85rem;
+  }
+
+  .nav-actions {
+    gap: 1rem !important;
+  }
+
+  .nav-actions .nexstay-btn-gold {
+    padding: 0.72rem 1.5rem;
+    font-size: 0.85rem;
+  }
+
+  .hero-search-panel {
+    padding: 1.55rem 1.85rem;
+  }
+
+  .gallery-masonry {
+    grid-auto-rows: 245px;
+  }
+}
+
+/* 1440px+ Large Desktop
+   -------------------------------------------------------------------------- */
+@media (min-width: 1440px) {
+  .container-xxl {
+    max-width: 1380px;
+  }
+
+  .gallery-masonry {
+    grid-auto-rows: 260px;
+    gap: 1.35rem;
+  }
+}
+
+/* Touch Device Safety (Prevent sticky hover states on mobile)
+   -------------------------------------------------------------------------- */
+@media (hover: none) {
+  .stay-card:hover,
+  .destination-card:hover,
+  .experience-card:hover {
+    transform: none;
+  }
+
+  .destination-card::after {
+    opacity: 0;
+  }
+}

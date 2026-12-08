@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STAY by NexSTAY — Discover Extraordinary Stays. Curated architectural hotels, cliffside sanctuaries, alpine chalets, and private island villas worldwide.">
+  <meta name="theme-color" content="#111111">
+  <title>NexSTAY — Discover Extraordinary Stays. | Luxury Hotel &amp; Resort Discovery</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Prevent theme flash before CSS parses -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('nexstay-theme');
+        var theme = (saved === 'dark' || saved === 'light') ? saved : 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-bs-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Modular Stylesheets (Loaded after Bootstrap to override cleanly) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Keyboard Skip Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================
+       STICKY GLASSMORPHISM NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg nexstay-navbar" aria-label="Primary navigation">
+      <div class="container-xxl px-3 px-sm-4 px-lg-3 px-xl-5">
+        <!-- Custom NexSTAY Brand Wordmark -->
+        <a class="navbar-brand nexstay-brand" href="#home" aria-label="NexSTAY — Discover Extraordinary Stays">
+          <span class="brand-emblem" aria-hidden="true">
+            <img src="assets/icons/nexstay-mark.svg" alt="" width="34" height="34">
+          </span>
+          <span class="brand-wordmark">
+            <span class="brand-prefix">Nex</span><span class="brand-core">STAY</span>
+          </span>
+        </a>
+
+        <!-- Mobile Right Controls (Theme Toggle + Hamburger) -->
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <button
+            type="button"
+            class="btn-theme-toggle"
+            data-theme-toggle
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+            title="Toggle color theme"
+          >
+            <i class="bi bi-moon-stars" aria-hidden="true"></i>
+          </button>
+
+          <button
+            class="navbar-toggler nexstay-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNavCollapse"
+            aria-controls="primaryNavCollapse"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="toggler-line"></span>
+            <span class="toggler-line"></span>
+            <span class="toggler-line"></span>
+          </button>
+        </div>
+
+        <!-- Collapsible Navigation Links -->
+        <div class="collapse navbar-collapse" id="primaryNavCollapse">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-1 gap-xl-2" id="primaryNavList">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home" data-nav-section="home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#destinations" data-nav-section="destinations">Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#stays" data-nav-section="stays">Stays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experiences" data-nav-section="experiences">Experiences</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" data-nav-section="about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" data-nav-section="contact">Contact</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-3">
+            <button
+              type="button"
+              class="btn-theme-toggle d-none d-lg-inline-flex"
+              data-theme-toggle
+              aria-label="Switch to dark theme"
+              aria-pressed="false"
+              title="Toggle color theme"
+            >
+              <i class="bi bi-moon-stars" aria-hidden="true"></i>
+            </button>
+
+            <a href="#stays" class="btn nexstay-btn-gold btn-sweep justify-content-center">
+              <span>Explore Now</span>
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section" aria-label="Hero showcase">
+      <div class="hero-media-wrapper" aria-hidden="true">
+        <img
+          src="assets/images/hero-resort.webp"
+          alt=""
+          class="hero-bg-image"
+          id="heroParallaxImg"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container-xxl px-3 px-sm-4 px-lg-5 hero-container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-xl-10 text-center hero-copy-block">
+            <p class="hero-eyebrow animate-hero-1">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              <span>STAY BY NEXSTAY &bull; ARCHITECTURAL HOSPITALITY</span>
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+            </p>
+
+            <h1 class="hero-title animate-hero-2">
+              Discover Extraordinary <em class="text-gold-italic">Stays.</em>
+            </h1>
+
+            <p class="hero-subtitle mx-auto animate-hero-3">
+              Curated cliffside sanctuaries, alpine thermal lodges, and secluded island villas crafted for discerning travelers seeking quiet architectural perfection.
+            </p>
+
+            <div class="hero-cta-group d-flex flex-wrap justify-content-center align-items-center gap-3 animate-hero-4">
+              <a href="#destinations" class="btn nexstay-btn-gold btn-sweep btn-lg-luxury">
+                <span>Explore Destinations</span>
+                <i class="bi bi-compass" aria-hidden="true"></i>
+              </a>
+              <a href="#stays" class="btn nexstay-btn-glass btn-lg-luxury">
+                <span>View Curated Stays</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Responsive Hotel Search Bar (Demonstration Filter Interface) -->
+        <div class="row justify-content-center hero-search-row animate-hero-5">
+          <div class="col-12 col-xl-11">
+            <form id="heroSearchForm" class="hero-search-panel glass-panel" novalidate aria-label="Search curated demonstration stays">
+              <div class="row g-3 align-items-end">
+                <div class="col-12 col-md-6 col-lg-3">
+                  <label for="searchDestination" class="search-field-label">
+                    <i class="bi bi-geo-alt text-gold" aria-hidden="true"></i>
+                    <span>Destination</span>
+                  </label>
+                  <select id="searchDestination" name="destination" class="form-select nexstay-input">
+                    <option value="all">All Iconic Destinations</option>
+                    <option value="Amalfi Coast">Amalfi Coast, Italy</option>
+                    <option value="Santorini">Santorini, Greece</option>
+                    <option value="Kyoto">Kyoto, Japan</option>
+                    <option value="Maldives">Baa Atoll, Maldives</option>
+                    <option value="St. Moritz">St. Moritz, Switzerland</option>
+                    <option value="Marrakech">Marrakech, Morocco</option>
+                  </select>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-6 col-lg-3">
+                  <label for="searchCheckIn" class="search-field-label">
+                    <i class="bi bi-calendar-event text-gold" aria-hidden="true"></i>
+                    <span>Check-in</span>
+                  </label>
+                  <input type="date" id="searchCheckIn" name="checkIn" class="form-control nexstay-input" required>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-6 col-lg-3">
+                  <label for="searchCheckOut" class="search-field-label">
+                    <i class="bi bi-calendar-check text-gold" aria-hidden="true"></i>
+                    <span>Check-out</span>
+                  </label>
+                  <input type="date" id="searchCheckOut" name="checkOut" class="form-control nexstay-input" required>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                  <div class="d-flex flex-column flex-sm-row gap-2 align-items-stretch align-items-sm-end">
+                    <div class="flex-grow-1">
+                      <label for="searchGuests" class="search-field-label">
+                        <i class="bi bi-people text-gold" aria-hidden="true"></i>
+                        <span>Guests</span>
+                      </label>
+                      <select id="searchGuests" name="guests" class="form-select nexstay-input">
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="6">5–6 Guests</option>
+                        <option value="8">7–8 Guests (Estate)</option>
+                      </select>
+                    </div>
+                    <button type="submit" class="btn nexstay-btn-gold btn-sweep search-submit-btn">
+                      <i class="bi bi-search" aria-hidden="true"></i>
+                      <span>Find Stays</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="search-panel-footer d-flex flex-wrap justify-content-between align-items-center gap-2 mt-3 pt-2">
+                <div id="searchFeedback" class="search-feedback" role="status" aria-live="polite">
+                  <i class="bi bi-info-circle me-1 text-gold" aria-hidden="true"></i>
+                  <span>Curated demonstration search — filters showcase collection without live booking.</span>
+                </div>
+                <span class="demo-pill-badge">Showcase Preview</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Scroll-Down Indicator -->
+      <a href="#destinations" class="scroll-indicator" aria-label="Scroll down to Featured Destinations">
+        <span class="scroll-indicator-text">Scroll</span>
+        <span class="scroll-indicator-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         FEATURED DESTINATIONS
+         ========================================================= -->
+    <section id="destinations" class="section-padding section-surface-base" aria-labelledby="destinationsHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="row align-items-end justify-content-between mb-5 gy-3" data-reveal>
+          <div class="col-12 col-lg-7">
+            <span class="section-eyebrow">01 &mdash; Featured Destinations</span>
+            <h2 id="destinationsHeading" class="section-title mb-0">
+              Six Horizons of Quiet <em class="text-gold-italic">Grandeur</em>
+            </h2>
+          </div>
+          <div class="col-12 col-lg-4">
+            <p class="section-lead mb-0">
+              Select a destination below to filter our curated sanctuaries and architectural residences by region.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Destination 1: Amalfi Coast -->
+          <div class="col-12 col-sm-6 col-lg-4" data-reveal data-reveal-delay="0">
+            <article class="destination-card">
+              <button type="button" class="destination-card-trigger" data-destination-filter="Amalfi Coast" aria-label="Explore stays in Amalfi Coast, Italy">
+                <div class="destination-media">
+                  <img
+                    src="assets/images/dest-amalfi.webp"
+                    alt="Sunlit limestone terrace overlooking the turquoise Amalfi Coast bay at golden hour"
+                    loading="lazy"
+                    width="800"
+                    height="1000"
+                  >
+                  <div class="destination-overlay"></div>
+                </div>
+                <div class="destination-content">
+                  <div class="destination-meta-row">
+                    <span class="destination-country">Italy</span>
+                    <span class="destination-count">Coastal Sanctuary</span>
+                  </div>
+                  <h3 class="destination-name">Amalfi Coast</h3>
+                  <p class="destination-desc">Limestone cliff terraces suspended above Tyrrhenian coves and terraced lemon groves.</p>
+                  <span class="destination-cta">
+                    <span>Filter Region</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <!-- Destination 2: Santorini -->
+          <div class="col-12 col-sm-6 col-lg-4" data-reveal data-reveal-delay="100">
+            <article class="destination-card">
+              <button type="button" class="destination-card-trigger" data-destination-filter="Santorini" aria-label="Explore stays in Santorini, Greece">
+                <div class="destination-media">
+                  <img
+                    src="assets/images/dest-santorini.webp"
+                    alt="Minimalist Cycladic cave infinity pool carved into Santorini caldera cliffs at sunset"
+                    loading="lazy"
+                    width="800"
+                    height="1000"
+                  >
+                  <div class="destination-overlay"></div>
+                </div>
+                <div class="destination-content">
+                  <div class="destination-meta-row">
+                    <span class="destination-country">Greece</span>
+                    <span class="destination-count">Volcanic Caldera</span>
+                  </div>
+                  <h3 class="destination-name">Santorini</h3>
+                  <p class="destination-desc">Sculpted Cycladic cave suites bathed in amber Aegean twilight and mineral silence.</p>
+                  <span class="destination-cta">
+                    <span>Filter Region</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <!-- Destination 3: Kyoto -->
+          <div class="col-12 col-sm-6 col-lg-4" data-reveal data-reveal-delay="200">
+            <article class="destination-card">
+              <button type="button" class="destination-card-trigger" data-destination-filter="Kyoto" aria-label="Explore stays in Kyoto, Japan">
+                <div class="destination-media">
+                  <img
+                    src="assets/images/dest-kyoto.webp"
+                    alt="Tranquil dark cedar Kyoto ryokan pavilion bordering a moss garden and glowing pond at dusk"
+                    loading="lazy"
+                    width="800"
+                    height="1000"
+                  >
+                  <div class="destination-overlay"></div>
+                </div>
+                <div class="destination-content">
+                  <div class="destination-meta-row">
+                    <span class="destination-country">Japan</span>
+                    <span class="destination-count">Cedar Ryokan</span>
+                  </div>
+                  <h3 class="destination-name">Kyoto</h3>
+                  <p class="destination-desc">Artisanal cedar pavilions, mossy temple gardens, and steaming private hinoki onsen.</p>
+                  <span class="destination-cta">
+                    <span>Filter Region</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <!-- Destination 4: Maldives -->
+          <div class="col-12 col-sm-6 col-lg-4" data-reveal data-reveal-delay="0">
+            <article class="destination-card">
+              <button type="button" class="destination-card-trigger" data-destination-filter="Maldives" aria-label="Explore stays in Baa Atoll, Maldives">
+                <div class="destination-media">
+                  <img
+                    src="assets/images/dest-maldives.webp"
+                    alt="Contemporary teak overwater villa suspended above a turquoise Maldives lagoon at sunrise"
+                    loading="lazy"
+                    width="800"
+                    height="1000"
+                  >
+                  <div class="destination-overlay"></div>
+                </div>
+                <div class="destination-content">
+                  <div class="destination-meta-row">
+                    <span class="destination-country">Maldives</span>
+                    <span class="destination-count">Atoll Biosphere</span>
+                  </div>
+                  <h3 class="destination-name">Baa Atoll</h3>
+                  <p class="destination-desc">Secluded teak overwater pavilions floating above living coral reefs and calm lagoons.</p>
+                  <span class="destination-cta">
+                    <span>Filter Region</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <!-- Destination 5: St. Moritz -->
+          <div class="col-12 col-sm-6 col-lg-4" data-reveal data-reveal-delay="100">
+            <article class="destination-card">
+              <button type="button" class="destination-card-trigger" data-destination-filter="St. Moritz" aria-label="Explore stays in St. Moritz, Switzerland">
+                <div class="destination-media">
+                  <img
+                    src="assets/images/dest-stmoritz.webp"
+                    alt="Timber and slate alpine luxury chalet in St. Moritz overlooking snow peaks at twilight"
+                    loading="lazy"
+                    width="800"
+                    height="1000"
+                  >
+                  <div class="destination-overlay"></div>
+                </div>
+                <div class="destination-content">
+                  <div class="destination-meta-row">
+                    <span class="destination-country">Switzerland</span>
+                    <span class="destination-count">Alpine Thermal</span>
+                  </div>
+                  <h3 class="destination-name">St. Moritz</h3>
+                  <p class="destination-desc">High-altitude timber lodges, glacier panoramas, and mineral thermal sanctuaries.</p>
+                  <span class="destination-cta">
+                    <span>Filter Region</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <!-- Destination 6: Marrakech -->
+          <div class="col-12 col-sm-6 col-lg-4" data-reveal data-reveal-delay="200">
+            <article class="destination-card">
+              <button type="button" class="destination-card-trigger" data-destination-filter="Marrakech" aria-label="Explore stays in Marrakech, Morocco">
+                <div class="destination-media">
+                  <img
+                    src="assets/images/dest-marrakech.webp"
+                    alt="Serene Marrakech luxury riad courtyard with emerald zellige pool and carved sandstone arches"
+                    loading="lazy"
+                    width="800"
+                    height="1000"
+                  >
+                  <div class="destination-overlay"></div>
+                </div>
+                <div class="destination-content">
+                  <div class="destination-meta-row">
+                    <span class="destination-country">Morocco</span>
+                    <span class="destination-count">Palatial Riad</span>
+                  </div>
+                  <h3 class="destination-name">Marrakech</h3>
+                  <p class="destination-desc">Carved sandstone courtyards, lantern-lit olive groves, and serene desert horizons.</p>
+                  <span class="destination-cta">
+                    <span>Filter Region</span>
+                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LUXURY STAYS COLLECTION
+         ========================================================= -->
+    <section id="stays" class="section-padding section-surface-alt" aria-labelledby="staysHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="row align-items-end justify-content-between mb-4 gy-3" data-reveal>
+          <div class="col-12 col-lg-7">
+            <span class="section-eyebrow">02 &mdash; Curated Collection</span>
+            <h2 id="staysHeading" class="section-title mb-0">
+              Architectural <em class="text-gold-italic">Luxury Stays</em>
+            </h2>
+          </div>
+          <div class="col-12 col-lg-5 text-lg-end">
+            <p class="section-lead mb-0">
+              Every property is presented with illustrative showcase rates and architectural details for discovery.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filters & Sort Controls -->
+        <div class="stays-toolbar d-flex flex-column flex-lg-row justify-content-between align-items-stretch align-items-lg-center gap-3 mb-4 pb-3" data-reveal>
+          <div class="filter-pills-wrap" role="tablist" aria-label="Filter luxury stays by category">
+            <button type="button" class="btn filter-pill active" data-category-filter="all" role="tab" aria-selected="true">
+              All Stays <span class="pill-count">6</span>
+            </button>
+            <button type="button" class="btn filter-pill" data-category-filter="coastal" role="tab" aria-selected="false">
+              Coastal &amp; Island <span class="pill-count">3</span>
+            </button>
+            <button type="button" class="btn filter-pill" data-category-filter="heritage" role="tab" aria-selected="false">
+              Heritage &amp; Oasis <span class="pill-count">2</span>
+            </button>
+            <button type="button" class="btn filter-pill" data-category-filter="wellness" role="tab" aria-selected="false">
+              Wellness &amp; Alpine <span class="pill-count">2</span>
+            </button>
+            <button type="button" class="btn filter-pill" data-category-filter="villas" role="tab" aria-selected="false">
+              Private Villas <span class="pill-count">3</span>
+            </button>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center gap-3">
+            <span id="staysResultCount" class="stays-result-count" aria-live="polite">Showing 6 sanctuaries</span>
+            <div class="sort-control-wrap d-flex align-items-center gap-2">
+              <label for="staysSort" class="sort-label mb-0">Sort:</label>
+              <select id="staysSort" class="form-select form-select-sm nexstay-select-inline" aria-label="Sort luxury stays">
+                <option value="featured">Curated Order</option>
+                <option value="rating-desc">Highest Rated</option>
+                <option value="price-asc">Rate: Low to High</option>
+                <option value="price-desc">Rate: High to Low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Search / Destination Context Banner -->
+        <div id="activeFilterBanner" class="active-filter-banner d-none mb-4" role="region" aria-label="Active search criteria">
+          <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2 flex-wrap">
+              <i class="bi bi-funnel-fill text-gold" aria-hidden="true"></i>
+              <span id="activeFilterSummary" class="fw-medium"></span>
+              <span class="demo-pill-badge">Demonstration Data</span>
+            </div>
+            <button type="button" id="resetFiltersBtn" class="btn btn-sm nexstay-btn-outline">
+              <i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i>
+              Reset Filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Stays Cards Grid (Populated & Synchronized by js/main.js) -->
+        <div id="staysGrid" class="row g-4" aria-live="polite"></div>
+
+        <!-- Meaningful Empty State -->
+        <div id="staysEmptyState" class="empty-state-panel text-center d-none">
+          <div class="empty-state-icon mx-auto mb-3" aria-hidden="true">
+            <i class="bi bi-compass"></i>
+          </div>
+          <h3 class="h4 mb-2">No Sanctuaries Match Your Current Criteria</h3>
+          <p class="text-muted-token mx-auto mb-4" style="max-width: 48ch;">
+            Adjust your guest capacity, destination, or collection filter to explore all six architectural residences in the NexSTAY showcase.
+          </p>
+          <button type="button" id="emptyResetBtn" class="btn nexstay-btn-gold btn-sweep">
+            <span>Show All Curated Stays</span>
+            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <noscript>
+          <div class="alert alert-warning mt-4" role="alert">
+            Please enable JavaScript to browse interactive stay filters, search criteria, and property detail modals.
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT NEXSTAY — ASYMMETRICAL SPLIT-SCREEN LAYOUT
+         ========================================================= -->
+    <section id="about" class="section-padding section-surface-base overflow-hidden" aria-labelledby="aboutHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <!-- Asymmetrical Visual Collage Column -->
+          <div class="col-12 col-lg-6" data-reveal>
+            <div class="about-collage">
+              <div class="about-main-frame">
+                <img
+                  src="assets/images/about-architecture.webp"
+                  alt="Minimalist travertine stone hotel gallery colonnade bathed in warm architectural sunlight"
+                  loading="lazy"
+                  width="800"
+                  height="1000"
+                >
+              </div>
+              <div class="about-inset-frame">
+                <img
+                  src="assets/images/about-sanctuary.webp"
+                  alt="Sculptural curved travertine staircase with bronze handrail and artisan ceramic vessels"
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                >
+              </div>
+              <div class="about-floating-badge glass-panel">
+                <span class="badge-kicker">CURATORIAL STANDARD</span>
+                <p class="mb-0 fw-semibold">Architecture &bull; Provenance &bull; Silence</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Narrative & Animated Statistics Column -->
+          <div class="col-12 col-lg-6" data-reveal data-reveal-delay="120">
+            <div class="about-editorial-content ps-lg-3">
+              <span class="section-eyebrow">03 &mdash; About NexSTAY</span>
+              <h2 id="aboutHeading" class="section-title mb-4">
+                Crafting Sanctuary Beyond <em class="text-gold-italic">Hospitality</em>
+              </h2>
+              <p class="about-lead mb-3">
+                Born from a passion for spatial serenity and regional craft, <strong>NexSTAY</strong> curates rare architectural hotels and private estates across six continents.
+              </p>
+              <p class="section-lead mb-4">
+                Rather than chasing fleeting opulence, our editorial curators vet every residence for natural light, locally quarried materials, environmental stewardship, and intuitive human warmth—turning every stay into an unforgettable dialogue with place.
+              </p>
+
+              <!-- Animated Statistics Grid -->
+              <div class="row g-3 g-sm-4 about-stats-grid mt-2 mb-4">
+                <div class="col-6">
+                  <div class="stat-card">
+                    <div class="stat-value">
+                      <span class="counter-number" data-count-to="42" data-suffix="+">42+</span>
+                    </div>
+                    <div class="stat-label">Curated Sanctuaries</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-card">
+                    <div class="stat-value">
+                      <span class="counter-number" data-count-to="18" data-suffix="">18</span>
+                    </div>
+                    <div class="stat-label">Iconic Destinations</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-card">
+                    <div class="stat-value">
+                      <span class="counter-number" data-count-to="99" data-suffix="%">99%</span>
+                    </div>
+                    <div class="stat-label">Guest Satisfaction</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-card">
+                    <div class="stat-value">
+                      <span class="counter-number" data-count-to="24" data-suffix="/7">24/7</span>
+                    </div>
+                    <div class="stat-label">Private Concierge</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center gap-3 pt-2">
+                <a href="#experiences" class="btn nexstay-btn-gold btn-sweep">
+                  <span>Explore Experiences</span>
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="#gallery" class="btn nexstay-btn-outline">
+                  <span>View Visual Archive</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PREMIUM EXPERIENCES
+         ========================================================= -->
+    <section id="experiences" class="section-padding section-surface-alt" aria-labelledby="experiencesHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="row justify-content-center text-center mb-5" data-reveal>
+          <div class="col-12 col-lg-8">
+            <span class="section-eyebrow">04 &mdash; Bespoke Experiences</span>
+            <h2 id="experiencesHeading" class="section-title mb-3">
+              Moments Designed for <em class="text-gold-italic">Total Immersion</em>
+            </h2>
+            <p class="section-lead mx-auto mb-0" style="max-width: 58ch;">
+              From subterranean alpine thermal circuits to sunset Mediterranean sailings, every residence unlocks bespoke cultural and restorative rituals.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Experience 1: Luxury Spa & Wellness -->
+          <div class="col-12 col-sm-6 col-xl-3" data-reveal data-reveal-delay="0">
+            <article class="experience-card h-100">
+              <div class="experience-media">
+                <img
+                  src="assets/images/exp-spa.webp"
+                  alt="Subterranean dark basalt stone thermal spa pool lit by warm golden candlelight"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                >
+                <span class="experience-icon-badge" aria-hidden="true">
+                  <i class="bi bi-droplet-half"></i>
+                </span>
+              </div>
+              <div class="experience-body">
+                <span class="experience-kicker">Restorative Rituals</span>
+                <h3 class="experience-title">Luxury Spa &amp; Wellness</h3>
+                <p class="experience-text">
+                  Subterranean basalt hammams, alpine mineral thermal springs, and private cedar onsen longevity journeys.
+                </p>
+                <button type="button" class="experience-action-link" data-experience-id="spa">
+                  <span>Inspect Rituals</span>
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Experience 2: Fine Dining -->
+          <div class="col-12 col-sm-6 col-xl-3" data-reveal data-reveal-delay="100">
+            <article class="experience-card h-100">
+              <div class="experience-media">
+                <img
+                  src="assets/images/exp-dining.webp"
+                  alt="Candlelit cliffside fine dining terrace overlooking a twilight coastal horizon"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                >
+                <span class="experience-icon-badge" aria-hidden="true">
+                  <i class="bi bi-cup-straw"></i>
+                </span>
+              </div>
+              <div class="experience-body">
+                <span class="experience-kicker">Culinary Provenance</span>
+                <h3 class="experience-title">Fine Dining &amp; Cellars</h3>
+                <p class="experience-text">
+                  Intimate cliffside tasting menus, seasonal kaiseki counters, and private sommelier cellar tastings.
+                </p>
+                <button type="button" class="experience-action-link" data-experience-id="dining">
+                  <span>Inspect Rituals</span>
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Experience 3: Private Villas -->
+          <div class="col-12 col-sm-6 col-xl-3" data-reveal data-reveal-delay="200">
+            <article class="experience-card h-100">
+              <div class="experience-media">
+                <img
+                  src="assets/images/exp-villa.webp"
+                  alt="Secluded Mediterranean stone estate villa courtyard with infinity pool and olive trees"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                >
+                <span class="experience-icon-badge" aria-hidden="true">
+                  <i class="bi bi-house-heart"></i>
+                </span>
+              </div>
+              <div class="experience-body">
+                <span class="experience-kicker">Total Seclusion</span>
+                <h3 class="experience-title">Private Villas</h3>
+                <p class="experience-text">
+                  Multi-pavilion coastal estates and overwater residences complete with dedicated household chefs and butlers.
+                </p>
+                <button type="button" class="experience-action-link" data-experience-id="villas">
+                  <span>Inspect Rituals</span>
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Experience 4: Adventure Experiences -->
+          <div class="col-12 col-sm-6 col-xl-3" data-reveal data-reveal-delay="300">
+            <article class="experience-card h-100">
+              <div class="experience-media">
+                <img
+                  src="assets/images/exp-adventure.webp"
+                  alt="Classic mahogany private yacht anchored in a calm coastal cove at golden sunset"
+                  loading="lazy"
+                  width="800"
+                  height="600"
+                >
+                <span class="experience-icon-badge" aria-hidden="true">
+                  <i class="bi bi-compass"></i>
+                </span>
+              </div>
+              <div class="experience-body">
+                <span class="experience-kicker">Bespoke Expeditions</span>
+                <h3 class="experience-title">Adventure Experiences</h3>
+                <p class="experience-text">
+                  Private classic yacht charters, glacier helicopter landings, and astronomer-guided Atlas desert evenings.
+                </p>
+                <button type="button" class="experience-action-link" data-experience-id="adventure">
+                  <span>Inspect Rituals</span>
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         IMAGE GALLERY — CSS GRID MASONRY + ACCESSIBLE LIGHTBOX
+         ========================================================= -->
+    <section id="gallery" class="section-padding section-surface-base" aria-labelledby="galleryHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="row align-items-end justify-content-between mb-5 gy-3" data-reveal>
+          <div class="col-12 col-lg-7">
+            <span class="section-eyebrow">05 &mdash; Visual Archive</span>
+            <h2 id="galleryHeading" class="section-title mb-0">
+              Atmosphere in <em class="text-gold-italic">Light &amp; Stone</em>
+            </h2>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <p class="section-lead mb-0">
+              Select any frame to launch the full-screen lightbox archive with keyboard navigation.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-masonry" role="list" aria-label="Curated hospitality photography gallery" data-reveal>
+          <button
+            type="button"
+            class="gallery-tile gallery-tile-tall"
+            data-gallery-index="0"
+            aria-label="Open photo: Twilight Infinity Horizon, Mediterranean Coast"
+          >
+            <img
+              src="assets/images/hero-resort.webp"
+              alt="Twilight cliffside infinity pool reflecting warm recessed resort lighting over the Mediterranean Sea"
+              loading="lazy"
+              width="1200"
+              height="675"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Mediterranean Cliffside</span>
+              <span class="gallery-caption-title">Twilight Infinity Horizon</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile"
+            data-gallery-index="1"
+            aria-label="Open photo: Ravello Limestone Penthouse, Amalfi Coast"
+          >
+            <img
+              src="assets/images/stay-ravello-suite.webp"
+              alt="Airy Amalfi Coast penthouse suite terrace with arched limestone doorways overlooking the sea"
+              loading="lazy"
+              width="1000"
+              height="625"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Amalfi Coast, Italy</span>
+              <span class="gallery-caption-title">Ravello Limestone Penthouse</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile"
+            data-gallery-index="2"
+            aria-label="Open photo: Subterranean Basalt Thermal Bath, St. Moritz"
+          >
+            <img
+              src="assets/images/exp-spa.webp"
+              alt="Serene dark basalt stone thermal spa illuminated by recessed warm golden candlelight"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Engadin Valley, Switzerland</span>
+              <span class="gallery-caption-title">Basalt Thermal Sanctuary</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile gallery-tile-wide"
+            data-gallery-index="3"
+            aria-label="Open photo: Soneva Lagoon Deck at Dusk, Maldives"
+          >
+            <img
+              src="assets/images/stay-maldives-pavilion.webp"
+              alt="Teak overwater villa deck with glowing infinity plunge pool above a calm Maldives lagoon"
+              loading="lazy"
+              width="1000"
+              height="625"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Baa Atoll, Maldives</span>
+              <span class="gallery-caption-title">Lagoon Pavilion at Dusk</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile gallery-tile-tall"
+            data-gallery-index="4"
+            aria-label="Open photo: Lantern Moss Pavilion, Kyoto"
+          >
+            <img
+              src="assets/images/dest-kyoto.webp"
+              alt="Cedar wood Kyoto ryokan pavilion reflected in a tranquil moss garden pond"
+              loading="lazy"
+              width="800"
+              height="1000"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Kyoto, Japan</span>
+              <span class="gallery-caption-title">Lantern Moss Pavilion</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile"
+            data-gallery-index="5"
+            aria-label="Open photo: Alpine Timber Hearth, St. Moritz"
+          >
+            <img
+              src="assets/images/stay-alpine-lodge.webp"
+              alt="Contemporary Swiss alpine suite with stone fireplace hearth and floor-to-ceiling snowy mountain views"
+              loading="lazy"
+              width="1000"
+              height="625"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">St. Moritz, Switzerland</span>
+              <span class="gallery-caption-title">Alpine Timber Hearth</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile"
+            data-gallery-index="6"
+            aria-label="Open photo: Twilight Terrace Tasting, Mediterranean"
+          >
+            <img
+              src="assets/images/exp-dining.webp"
+              alt="Intimate candlelit cliffside fine dining table at twilight overlooking the ocean"
+              loading="lazy"
+              width="800"
+              height="600"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Cyclades, Greece</span>
+              <span class="gallery-caption-title">Twilight Terrace Tasting</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-tile gallery-tile-wide"
+            data-gallery-index="7"
+            aria-label="Open photo: Zellige Courtyard Pool, Marrakech"
+          >
+            <img
+              src="assets/images/dest-marrakech.webp"
+              alt="Marrakech luxury riad courtyard with emerald zellige pool and olive trees"
+              loading="lazy"
+              width="800"
+              height="1000"
+            >
+            <span class="gallery-caption">
+              <span class="gallery-caption-loc">Marrakech, Morocco</span>
+              <span class="gallery-caption-title">Zellige Courtyard Sanctuary</span>
+            </span>
+            <span class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TESTIMONIALS — BOOTSTRAP CAROUSEL
+         ========================================================= -->
+    <section id="testimonials" class="section-padding section-surface-alt" aria-labelledby="testimonialsHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="row justify-content-center text-center mb-5" data-reveal>
+          <div class="col-12 col-lg-7">
+            <span class="section-eyebrow">06 &mdash; Guest Chronicles</span>
+            <h2 id="testimonialsHeading" class="section-title mb-0">
+              Reflections From <em class="text-gold-italic">Past Guests</em>
+            </h2>
+          </div>
+        </div>
+
+        <div class="row justify-content-center" data-reveal>
+          <div class="col-12 col-lg-10 col-xl-9">
+            <div id="testimonialCarousel" class="carousel slide nexstay-carousel" data-bs-ride="carousel" data-bs-interval="6500">
+              <div class="carousel-inner">
+                <!-- Testimonial 1 -->
+                <div class="carousel-item active">
+                  <article class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="Rated 5 out of 5 stars">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                      “Waking to morning mist drifting across our private hinoki bath in Kyoto felt timeless. Every proportion, texture, and unspoken gesture by the staff made the pavilion feel like a living museum of calm.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <div class="author-monogram" aria-hidden="true">EC</div>
+                      <div class="text-start">
+                        <div class="author-name">Elena Castellano</div>
+                        <div class="author-meta">Architectural Curator, Milan &bull; Stayed at Amanokawa Pavilion</div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="carousel-item">
+                  <article class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="Rated 5 out of 5 stars">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                      “From our sunset Riva transfer along the Amalfi cliffs to dinner beneath the Ravello lemon pergola, NexSTAY turned an anniversary escape into effortless Mediterranean poetry.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <div class="author-monogram" aria-hidden="true">JH</div>
+                      <div class="text-start">
+                        <div class="author-name">Julian &amp; Claire Mercer</div>
+                        <div class="author-meta">London, United Kingdom &bull; Stayed at Villa Ravello Terrazza</div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="carousel-item">
+                  <article class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="Rated 5 out of 5 stars">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                      “The contrast of skiing crisp Engadin powder by noon and sinking into a steaming basalt thermal bath beneath alpine stars by twilight is unmatched anywhere in Europe.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <div class="author-monogram" aria-hidden="true">LV</div>
+                      <div class="text-start">
+                        <div class="author-name">Laurent Vasseur</div>
+                        <div class="author-meta">Geneva, Switzerland &bull; Stayed at Chesa Aurelia Alpine</div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="carousel-item">
+                  <article class="testimonial-card">
+                    <div class="testimonial-stars" aria-label="Rated 5 out of 5 stars">
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                      <i class="bi bi-star-fill" aria-hidden="true"></i>
+                    </div>
+                    <blockquote class="testimonial-quote">
+                      “Stepping through the carved cedar doors of Dar Al-Qamar into the quiet emerald courtyard felt like entering another century—unhurried, fragrant with orange blossom, and impeccably curated.”
+                    </blockquote>
+                    <div class="testimonial-author">
+                      <div class="author-monogram" aria-hidden="true">NA</div>
+                      <div class="text-start">
+                        <div class="author-name">Nadia Al-Mansoor</div>
+                        <div class="author-meta">Dubai, UAE &bull; Stayed at Dar Al-Qamar Riad</div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <!-- Carousel Controls & Indicators -->
+              <div class="carousel-footer-controls d-flex align-items-center justify-content-between mt-4 px-2">
+                <button class="carousel-nav-btn" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous guest review">
+                  <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                </button>
+
+                <div class="carousel-indicators nexstay-carousel-indicators position-static m-0">
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Review 1"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
+                  <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3" aria-label="Review 4"></button>
+                </div>
+
+                <button class="carousel-nav-btn" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next guest review">
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NEWSLETTER — THE PRIVATE DISPATCH
+         ========================================================= -->
+    <section id="newsletter" class="section-padding section-surface-base" aria-labelledby="newsletterHeading">
+      <div class="container-xxl px-3 px-sm-4 px-lg-5">
+        <div class="newsletter-panel" data-reveal>
+          <div class="row align-items-center gy-4 gx-lg-5">
+            <div class="col-12 col-lg-6">
+              <span class="section-eyebrow">07 &mdash; The Private Dispatch</span>
+              <h2 id="newsletterHeading" class="section-title mb-3">
+                Receive Seasonal <em class="text-gold-italic">Editions</em>
+              </h2>
+              <p class="section-lead mb-2">
+                Invitations to new architectural openings, private villa seasons, and curated travel essays—delivered monthly.
+              </p>
+              <p class="newsletter-demo-notice mb-0">
+                <i class="bi bi-shield-check text-gold me-1" aria-hidden="true"></i>
+                <strong>Simulation Notice:</strong> Newsletter subscriptions are simulated locally for demonstration purposes only. No email is stored or transmitted.
+              </p>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <form id="newsletterForm" class="newsletter-form" novalidate aria-label="Simulated newsletter subscription">
+                <label for="newsletterEmail" class="visually-hidden">Email address</label>
+                <div class="newsletter-input-group">
+                  <input
+                    type="email"
+                    id="newsletterEmail"
+                    name="email"
+                    class="form-control newsletter-input"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    aria-describedby="newsletterFeedback"
+                    required
+                  >
+                  <button type="submit" class="btn nexstay-btn-gold btn-sweep newsletter-submit">
+                    <span>Subscribe</span>
+                    <i class="bi bi-send" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div id="newsletterFeedback" class="newsletter-feedback mt-3" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER — OBSIDIAN LUXURY ANCHOR
+       ========================================================= -->
+  <footer id="contact" class="site-footer" aria-label="Footer and contact details">
+    <div class="container-xxl px-3 px-sm-4 px-lg-5">
+      <div class="row gy-5 pb-5 border-bottom border-footer">
+        <!-- Brand Column -->
+        <div class="col-12 col-lg-4">
+          <a class="nexstay-brand footer-brand mb-3" href="#home" aria-label="Back to top — NexSTAY">
+            <span class="brand-emblem" aria-hidden="true">
+              <img src="assets/icons/nexstay-mark.svg" alt="" width="34" height="34">
+            </span>
+            <span class="brand-wordmark">
+              <span class="brand-prefix">Nex</span><span class="brand-core">STAY</span>
+            </span>
+          </a>
+          <p class="footer-tagline mb-3">Discover Extraordinary Stays.</p>
+          <p class="footer-description mb-4">
+            An editorial luxury hospitality showcase highlighting architectural retreats across coastal, alpine, and cultural landscapes. All listings and inquiries are demonstration data.
+          </p>
+          <div class="footer-socials d-flex align-items-center gap-2" aria-label="Social channels">
+            <button type="button" class="social-icon-btn" data-social-demo="Instagram" aria-label="NexSTAY Instagram showcase preview">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="social-icon-btn" data-social-demo="Pinterest" aria-label="NexSTAY Pinterest showcase preview">
+              <i class="bi bi-pinterest" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="social-icon-btn" data-social-demo="YouTube" aria-label="NexSTAY YouTube showcase preview">
+              <i class="bi bi-youtube" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="social-icon-btn" data-social-demo="LinkedIn" aria-label="NexSTAY LinkedIn showcase preview">
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div id="socialToastInline" class="social-inline-note mt-2" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="col-6 col-sm-4 col-lg-2 offset-lg-1">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#stays">Luxury Stays</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#about">About NexSTAY</a></li>
+            <li><a href="#gallery">Visual Archive</a></li>
+          </ul>
+        </div>
+
+        <!-- Destinations Shortcuts -->
+        <div class="col-6 col-sm-4 col-lg-2">
+          <h3 class="footer-heading">Regions</h3>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><button type="button" class="footer-filter-link" data-destination-filter="Amalfi Coast">Amalfi Coast</button></li>
+            <li><button type="button" class="footer-filter-link" data-destination-filter="Santorini">Santorini</button></li>
+            <li><button type="button" class="footer-filter-link" data-destination-filter="Kyoto">Kyoto</button></li>
+            <li><button type="button" class="footer-filter-link" data-destination-filter="Maldives">Baa Atoll</button></li>
+            <li><button type="button" class="footer-filter-link" data-destination-filter="St. Moritz">St. Moritz</button></li>
+            <li><button type="button" class="footer-filter-link" data-destination-filter="Marrakech">Marrakech</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="col-12 col-sm-4 col-lg-3">
+          <h3 class="footer-heading">Private Concierge</h3>
+          <ul class="footer-contact list-unstyled mb-0">
+            <li>
+              <i class="bi bi-envelope text-gold" aria-hidden="true"></i>
+              <a href="mailto:concierge@nexstay-demo.example">concierge@nexstay-demo.example</a>
+            </li>
+            <li>
+              <i class="bi bi-telephone text-gold" aria-hidden="true"></i>
+              <span>+41 44 580 00 00 (Demo Desk)</span>
+            </li>
+            <li>
+              <i class="bi bi-geo-alt text-gold" aria-hidden="true"></i>
+              <span>Rue du Rh&ocirc;ne 42, Geneva &bull; Milan &bull; Kyoto</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Row -->
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 pt-4">
+        <p class="footer-copyright mb-0">
+          &copy; 2026 <strong>STAY / NexSTAY</strong>. Frontend Showcase &amp; Demonstration Data Only.
+        </p>
+        <a href="#home" class="footer-top-link">
+          <span>Back to Top</span>
+          <i class="bi bi-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Floating Back-to-Top Button -->
+  <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top of page" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- =========================================================
+       HOTEL DETAILS MODAL (BOOTSTRAP 5 MODAL)
+       ========================================================= -->
+  <div class="modal fade nexstay-modal" id="stayDetailsModal" tabindex="-1" aria-labelledby="stayModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <div>
+            <span id="stayModalLocation" class="modal-eyebrow"></span>
+            <h2 class="modal-title h3 mt-1" id="stayModalTitle">Residence Name</h2>
+          </div>
+          <button type="button" class="btn-close nexstay-modal-close" data-bs-dismiss="modal" aria-label="Close residence details"></button>
+        </div>
+        <div class="modal-body pt-3">
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-lg-6">
+              <div class="modal-hero-frame">
+                <img id="stayModalImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="1000" height="625">
+                <span id="stayModalCategory" class="modal-category-badge"></span>
+              </div>
+
+              <div class="row g-2 mt-2" id="stayModalSpecs"></div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <div id="stayModalRating" class="stay-rating-pill"></div>
+                <div id="stayModalPrice" class="stay-modal-price"></div>
+              </div>
+
+              <p id="stayModalDescription" class="modal-description mb-4"></p>
+
+              <h3 class="h6 text-uppercase tracking-wider mb-3">Signature Amenities</h3>
+              <ul id="stayModalAmenities" class="modal-amenities-list list-unstyled mb-4"></ul>
+
+              <div class="demo-inquiry-box p-3 p-sm-4">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                  <span class="fw-semibold">Demonstration Concierge Preview</span>
+                  <span class="demo-pill-badge">No Live Booking</span>
+                </div>
+                <p id="stayModalDateSummary" class="small text-muted-token mb-3"></p>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" id="demoInquiryBtn" class="btn nexstay-btn-gold btn-sweep flex-grow-1">
+                    <span>Simulate Inquiry Request</span>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" id="modalWishlistBtn" class="btn nexstay-btn-outline" aria-pressed="false">
+                    <i class="bi bi-heart me-1" aria-hidden="true"></i>
+                    <span>Save</span>
+                  </button>
+                </div>
+                <div id="demoInquiryStatus" class="mt-3 small" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       EXPERIENCE DOSSIER MODAL (BOOTSTRAP 5 MODAL)
+       ========================================================= -->
+  <div class="modal fade nexstay-modal" id="experienceModal" tabindex="-1" aria-labelledby="experienceModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <div>
+            <span id="experienceModalKicker" class="modal-eyebrow"></span>
+            <h2 class="modal-title h3 mt-1" id="experienceModalTitle">Experience Title</h2>
+          </div>
+          <button type="button" class="btn-close nexstay-modal-close" data-bs-dismiss="modal" aria-label="Close experience dossier"></button>
+        </div>
+        <div class="modal-body pt-3">
+          <div class="row g-4 align-items-center">
+            <div class="col-12 col-md-5">
+              <div class="modal-hero-frame">
+                <img id="experienceModalImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="800" height="600">
+              </div>
+            </div>
+            <div class="col-12 col-md-7">
+              <p id="experienceModalDescription" class="modal-description mb-3"></p>
+              <h3 class="h6 text-uppercase tracking-wider mb-2">Included Highlights</h3>
+              <ul id="experienceModalHighlights" class="modal-amenities-list list-unstyled mb-4"></ul>
+              <button type="button" id="experienceFilterStaysBtn" class="btn nexstay-btn-gold btn-sweep">
+                <span>View Matching Residences</span>
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       ACCESSIBLE IMAGE GALLERY LIGHTBOX
+       ========================================================= -->
+  <div
+    id="galleryLightbox"
+    class="gallery-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog" role="document">
+      <div class="lightbox-topbar">
+        <div id="lightboxCounter" class="lightbox-counter">01 / 08</div>
+        <button type="button" id="lightboxCloseBtn" class="lightbox-icon-btn" aria-label="Close image lightbox (Escape)">
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" id="lightboxPrevBtn" class="lightbox-nav-btn lightbox-prev" aria-label="Previous image (Left arrow)">
+          <i class="bi bi-chevron-left" aria-hidden="true"></i>
+        </button>
+
+        <figure class="lightbox-figure m-0">
+          <img id="lightboxImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="lightbox-image">
+          <figcaption class="lightbox-caption mt-3">
+            <span id="lightboxLocation" class="lightbox-location d-block"></span>
+            <h3 id="lightboxTitle" class="lightbox-title h5 mt-1 mb-1"></h3>
+            <p id="lightboxDesc" class="lightbox-desc mb-0"></p>
+          </figcaption>
+        </figure>
+
+        <button type="button" id="lightboxNextBtn" class="lightbox-nav-btn lightbox-next" aria-label="Next image (Right arrow)">
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS & Custom Application Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
