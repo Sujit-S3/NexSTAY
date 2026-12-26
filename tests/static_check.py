@@ -28,3 +28,8 @@ for value in page.refs:
 for filename in re.findall(r"""assets/[^'"\s]+""", (ROOT / "js/main.js").read_text()):
     assert (ROOT / filename).is_file(), filename
 print("HTML fragments, IDs and assets verified.")
+
+html = (ROOT / "index.html").read_text()
+assert '<meta name="robots" content="noindex, follow">' in html
+assert "No real listings, reservations, or payments." in html
+assert 'name="email"' not in html  # Fail closed if JavaScript does not load.
