@@ -15,6 +15,9 @@ with sync_playwright() as playwright:
         assert page.evaluate("JSON.parse(localStorage.getItem('nexstay-saved-stays')).length") == 1
         cards.first.click()
         expect(page.locator("#stayDetailsModal")).to_be_visible()
+        # Bootstrap ignores dismissal during its fade transition. Wait for its
+        # focus trap to activate (shown.bs.modal), then exercise Escape.
+        expect(page.locator("#stayDetailsModal")).to_be_focused()
         page.keyboard.press("Escape")
         expect(page.locator("#stayDetailsModal")).not_to_be_visible()
         page.locator("[data-category-filter=all]").click()
