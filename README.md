@@ -37,6 +37,9 @@ STAY/ (NexSTAY)
 │   └── icons/
 │       ├── favicon.svg
 │       └── nexstay-mark.svg
+├── tests/
+│   ├── static_check.py    # Static structure and asset checks
+│   └── browser_smoke.py   # Playwright browser smoke test
 └── README.md
 ```
 
@@ -63,10 +66,12 @@ Because NexSTAY uses static HTML, CSS, Vanilla JavaScript, and local WebP assets
 
 1. **Direct Local Preview (Recommended via local server for optimal font/image behavior):**
    ```bash
-   python -m http.server 8080
+   python3 -m http.server 8080
    ```
-   Then open `http://localhost:8080/` in your browser.
+   On Windows, where `python3` may not be on PATH, use `python -m http.server 8080` instead. Then open `http://localhost:8080/` in your browser.
 2. **VS Code Live Server:** Right-click `index.html` and select **Open with Live Server**.
+
+No public live demo is linked from this repository yet; the site is a static showcase with demonstration data only, so any static host can serve the repository root as-is.
 
 ---
 
