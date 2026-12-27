@@ -130,3 +130,6 @@ Audited in **Google Chrome (headless CDP)** across all 7 target viewport widths 
 - [x] **Bootstrap 5**: Grid, Navbar, Collapse, Carousel, Modals, Cards, Forms, Buttons, Utilities + Custom Overrides
 - [x] **JavaScript**: `localStorage` theme switching, Destination & Category filtering, Sorting, Stay & Experience modals, Date & Guest validation, Newsletter validation, Intersection Observer reveals & counters, Accessible Lightbox, Back-to-Top, Active Nav highlighting
 - [x] **Showcase Transparency**: All bookings, rates, availability, and newsletter subscriptions explicitly labeled as demonstration data
+
+---
+Built by Surya Sujit Sanapala. More projects on my [GitHub profile](https://github.com/Sujit-S3).
