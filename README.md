@@ -138,3 +138,13 @@ Audited in **Google Chrome (headless CDP)** across all 7 target viewport widths 
 
 ---
 Built by Surya Sujit Sanapala. More projects on my [GitHub profile](https://github.com/Sujit-S3).
+
+## Verified interface walkthrough
+
+Actual screenshots from a local run of the responsive hotel-discovery coursework. Properties and prices are fictional. Category filters update the sample listings, wishlist preferences are saved locally in the browser, and the details modal presents information without making a booking. No reservation or payment is processed.
+
+![NexSTAY home page](docs/media/start.jpg)
+
+![Wellness category filter](docs/media/filter.jpg)
+
+![Fictional stay details modal](docs/media/details.jpg)
